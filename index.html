@@ -137,6 +137,8 @@ a.pdf:hover { text-decoration: underline; text-underline-offset: 3px; }
 .what { min-width: 0; }
 .what strong { font-weight: 600; }
 .what .sub { display: block; color: var(--muted); font-size: 0.95rem; }
+.nw { white-space: nowrap; }
+.what .sub.desc { margin-top: 0.35rem; }
 .tag {
   display: inline-block; margin-left: 0.4rem; padding: 0 0.45rem;
   font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
@@ -196,9 +198,21 @@ footer {
     </div>
   </section>
 
+  <section id="writing" aria-labelledby="h-writing">
+    <h2 id="h-writing">Expository writing</h2>
+    <ul class="entries">
+      <li class="entry">
+        <span class="when">Apr 2025</span>
+        <span class="what"><strong><a href="p_adic_families_of_modular_forms.pdf"><span class="nw"><i>p</i>-adic</span> families obtained from Eisenstein series</a></strong>
+          <span class="sub">Essay for the M2 course <i><span class="nw">L-functions</span> of a modular form, special values, cohomology, and congruences</i>, Sorbonne University · PDF, 18 pages</span>
+          <span class="sub desc">An exposition of <span class="nw"><i>p</i>-adic</span> families of modular forms and <span class="nw">Λ-adic</span> forms: <span class="nw"><i>p</i>-adic</span> <span class="nw"><i>L</i>-functions</span> up to the generalized Kubota–Leopoldt interpolation formula, and the construction of <span class="nw">Λ-adic</span> forms by interpolating the coefficients of Eisenstein series. It follows Hida's <cite>Elementary Theory of <span class="nw">L-functions</span> and Eisenstein Series</cite>; the results are not new.</span></span>
+      </li>
+    </ul>
+  </section>
+
   <section id="research" aria-labelledby="h-research">
     <h2 id="h-research">Research interests</h2>
-    <p>Arithmetic geometry and number theory, in particular elliptic curves and abelian varieties, their reductions, modular curves, and Arakelov theory.</p>
+    <p>Arithmetic geometry and number theory, in particular elliptic curves and abelian varieties, their reductions, equidistribution, Arakelov theory, and modular forms, with an interest in automorphic forms, <span class="nw"><i>L</i>-functions</span>, and K3 surfaces.</p>
   </section>
 
   <section id="talks" aria-labelledby="h-talks">
@@ -206,12 +220,12 @@ footer {
     <ul class="entries">
       <li class="entry">
         <span class="when">3 Dec 2026</span>
-        <span class="what"><strong>Supersingular and isogenous reductions of elliptic curves</strong><span class="tag">Upcoming</span>
+        <span class="what"><strong>Supersingular and isogenous reductions of elliptic curves</strong>
           <span class="sub">Seminar on Algebra, Logic and Number Theory (A.Lo.Te.br-a), Faculty of Mathematics, University of Belgrade</span></span>
       </li>
       <li class="entry">
         <span class="when">4 Dec 2026</span>
-        <span class="what"><strong>Supersingular and isogenous reductions of elliptic curves</strong><span class="tag">Upcoming</span>
+        <span class="what"><strong>Supersingular and isogenous reductions of elliptic curves</strong>
           <span class="sub">Student Seminar, Mathematical Institute of the Serbian Academy of Sciences and Arts, Belgrade</span></span>
       </li>
     </ul>
@@ -288,7 +302,7 @@ footer {
     </ul>
   </section>
 
-  <footer>Last updated November 2026</footer>
+  <footer>Last updated December 2026</footer>
 </div>
 </body>
 </html>
